@@ -2,7 +2,9 @@
 
 Research draft · 12 December 2026 · [По-русски](../README.ru.md)
 
-Fix a scalar two-phase input and vary only the speed of the second clock. Which ratios make the closure of the steady response fractal in physical space? We give an explicit $2/3$-Hölder input for which the dimension equals $5/2$ precisely on an uncountable Cantor set and equals two at all other irrational ratios. A second construction realizes dimension $11/5$ on a Cantor set of dimension $1/3$. In both cases the Hausdorff and box dimensions agree. The response is locally exponentially stable.
+Two clocks drive a Chua circuit. Keep the input fixed and turn only the second clock. One input realizes **every dimension from 2 to 2.5** for the closure of a steady trajectory. For each value above two, the ratios giving exactly that value form a Cantor set of irrational numbers. The larger the jump, the smaller the set can be. One construction reaches the sharp Hausdorff bound at every level at once.
+
+[See the spectrum](09-spectrum.md#thm-full-spectrum) · [Compare two Cantor sets](08-compact.md#two-compact-sets) · [Find the observation time](12-observation.md#thm-cantor-time)
 
 ## Contents
 
@@ -13,8 +15,23 @@ Fix a scalar two-phase input and vary only the speed of the second clock. Which 
 5. [A single exceptional slope and its resolution scale](05-crossover.md)
 6. [Exact dimensions in two published Chua examples](06-audit.md)
 7. [Relation to previous work](07-references.md)
+8. [Which compact sets support a prescribed dimension?](08-compact.md)
+9. [A whole spectrum from one input](09-spectrum.md)
+10. [A computable input for a positive-dimensional Cantor set](10-explicit.md)
+11. [The Cantor law survives switching in Chua's circuit](11-switching.md)
+12. [Resolving a whole Cantor set and timing the observation](12-observation.md)
 
-## Main result
+## How large can one level be?
+
+For one $2/3$-Hölder signal, the level set where the response has dimension $t$ has dimension
+
+$$
+\frac{2}{t-1}-\frac43,\qquad 2<t\le 5/2.
+$$
+
+At $t=5/2$ the level set is still uncountable. At $t=23/10$ its dimension is $8/39$. This is a conclusion about individual levels of the [same input](10-explicit.md#cor-computable-spectrum). It follows by combining the universal bound in Section 3 and the coding in Section 9.
+
+## A prescribed compact set
 
 Let $1/2<\alpha<1$. Among nonempty compact sets of irrational ratios, exactly the sets of *packing dimension zero* can support the maximum $1+1/\alpha$ everywhere with dimension two at every other irrational ratio, for a single $C^\alpha$ input in the central branch. More generally, if $E$ has equal Hausdorff and packing dimension $d<2(1-\alpha)$, the largest common dimension one can attain on $E$ is
 
@@ -22,7 +39,7 @@ $$
 \boxed{\quad 1+\frac{1}{\alpha+d/2}\quad}.
 $$
 
-Indeed the upper bound follows by solving [(3.1)](03-bound.md#eq-slope-h) for $b$. The construction in Theorem [4.5](04-random.md#thm-rnd-packing) attains it simultaneously on $E$ and gives dimension two off $E$. In this statement $E$ is again nonempty and compact and the phase-image convention below also permits rational parameters. Randomness is used to choose a single profile once. The evolution is deterministic thereafter.
+Indeed the upper bound follows by solving [(3.1)](03-bound.md#eq-slope-h) for $b$. The construction in Theorem [4.5](04-random.md#thm-rnd-packing) attains it simultaneously on $E$ and gives dimension two off $E$. In this statement $E$ is again nonempty and compact and the phase-image convention in Section 1 also permits rational parameters. Randomness is used to choose a single profile once. The evolution is deterministic thereafter.
 
 ![The golden-ratio fiber and the maximum common dimension](../figures/spectrum.png)
 
@@ -32,8 +49,12 @@ A. Sample points from the fiber with slope $\varphi$ in Section [2](02-cantor.md
 
 Section [1](01-system.md) specifies the dynamics and observable. Section [2](02-cantor.md) gives the fully explicit construction. Sections [3](03-bound.md) and [4](04-random.md) prove the size bounds and the simultaneous realization theorem, including the endpoint characterization in Corollary [4.6](04-random.md#cor-rnd-characterization). Section [5](05-crossover.md) quantifies the resolution and time needed to detect an isolated exceptional slope. Section [6](06-audit.md) returns to the motivation, Examples 1 and 3 of [[1](07-references.md#ref-1)]. Their exact dimension is two even though a five-scale regression for Example 3 can give $2.51$.
 
+[Section 8](08-compact.md) takes up irregular compact sets. A dyadic covering formula optimizes the minimum dimension, while a separate necessary and sufficient test handles exact equality. [Section 9](09-spectrum.md) prescribes many values at once. [Section 10](10-explicit.md) chooses coefficients deterministically and proves that a finite laboratory example has a computable continuation.
+
+[Section 11](11-switching.md) uses a separate input with four genuine branch crossings per turn. [Section 12](12-observation.md) gives joint resolution bounds for a regular Cantor set from Section 4, including the computable choice of Section 10. Filling times depend on the continued fractions of the frequency ratio.
+
 ## Scope
 
-The conclusions concern the projection onto the three circuit coordinates. The examples use a rough input and remain in one linear branch. They do not establish chaotic dynamics, switching, or the dimension of a global attractor. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
+The conclusions concern the projection onto the three circuit coordinates. The central response model applies throughout except for the switching construction in Section 11. The claims concern stationary responses. They do not establish chaos or global attraction. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
 
 [Start with the system and observable →](01-system.md) · [Verification notes](../CHECKS.md) · [Related literature](../PRIOR-ART.md)

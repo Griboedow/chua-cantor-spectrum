@@ -2,15 +2,19 @@
 
 [Full article and proofs](https://griboedow.github.io/research/chua-cantor-spectrum/docs/README.html) · [По-русски](README.ru.md) · [Literature check](PRIOR-ART.md) · [Proof checks](CHECKS.md)
 
-Keep the circuit and its two-phase input fixed. Turn only the second clock, so the two angular speeds are $1$ and $\lambda$. Can the dimension of a steady trajectory closure jump at precisely the points of a Cantor set?
+Two clocks drive a Chua circuit. Vary only the second frequency. One fixed input realizes **every dimension from 2 to 2.5** for the steady trajectory closure. For every $2<t\le 5/2$, the ratios giving exactly $t$ form an irrational Cantor set of dimension $2/(t-1)-4/3$. Each level simultaneously reaches its sharp Hausdorff bound.
 
-**Yes.** Each row below uses a different input. A single profile in each row works simultaneously for every slope. Each exceptional set consists entirely of irrationals. Dimensions refer to the three state coordinates and agree in the Hausdorff, lower box and upper box senses.
+[Explore the spectrum online](https://griboedow.github.io/research/chua-cantor-spectrum/docs/09-spectrum.html#levels) · [Read the proof](docs/09-spectrum.md#thm-full-spectrum) · [How to select the coefficients](docs/10-explicit.md#cor-computable-spectrum)
+
+## Three simpler experiments
+
+Each row uses a different profile in the third channel. Within each experiment the profile is fixed for all slopes. Dimensions here are measured in the three state coordinates and agree in the Hausdorff and both box senses.
 
 | Input regularity | Dimension of the Cantor set | On the set | At every other irrational ratio | Construction |
 |---|---:|---:|---:|---|
 | 2/3 | 0 | 5/2 | 2 | [Explicit formula, §2](docs/02-cantor.md) |
-| 2/3 | 1/3 | 11/5 | 2 | [Random series, §4.3](docs/04-random.md#cor-positive-cantor) |
-| 13/24 | 1/4 | 5/2 | 2 | [Base-16 variant, §4.3](docs/04-random.md#cor-positive-cantor) |
+| 2/3 | 1/3 | 11/5 | 2 | [Computable series, §10](docs/10-explicit.md#thm-computable) |
+| 13/24 | 1/4 | 5/2 | 2 | [Base-16 variant, §10](docs/10-explicit.md#thm-computable) |
 
 ![Marked points in the golden-ratio fiber and the exact dimension bound for 2/3-Hölder inputs](figures/spectrum.png)
 
@@ -30,9 +34,23 @@ $$
 
 This follows from [Theorem 3.1](docs/03-bound.md#thm-direction-bound) and [Theorem 4.5](docs/04-random.md#thm-rnd-packing). At the maximum $1+1/\alpha$, a compact exceptional set is realizable exactly when its packing dimension is zero. Zero-dimensional Cantor sets are uncountable.
 
+## What changes on a more irregular set?
+
+Two Cantor sets of frequency ratios can have the same Hausdorff dimension zero and packing dimension $1/3$, yet give different optimal guarantees. The best minimum Hausdorff dimensions of the response are $11/5$ and $38/17$ in the [two examples](docs/08-compact.md#two-compact-sets). A mixed-scale covering cost measures the difference.
+
+- [Theorem 8.2](docs/08-compact.md#thm-profile-sharp) gives the attained maximum of the minimum Hausdorff dimension for every nonempty compact set. It gives the same optimum for the lower box dimension.
+- [Theorem 8.3](docs/08-compact.md#thm-exact) characterizes exact equality of all three dimensions throughout an arbitrary set by a variational formula. It uses countable covers and limits of finite tables. The simpler formula need not be assumed to settle that stronger question.
+- [Theorem 9.1](docs/09-spectrum.md#thm-spectrum) assigns different dimensions to different slopes under a packing bound on the superlevel sets.
+
+## Two tests of the model
+
+**Switching.** [Theorem 11.1](docs/11-switching.md#thm-switching) preserves the explicit $5/2$ versus $2$ law through four crossings per cycle. The sufficient overshoot parameter is extremely small. Ordinary double precision cannot resolve that construction.
+
+**Observation time.** For the base-eight input, with distance $\delta$ from the exceptional set, the leading crossover scale is $\varepsilon=\delta^{5/6}$. The typical filling time on the set is $\varepsilon^{-6/5+o(1)}$. [Section 12](docs/12-observation.md) gives uniform covering estimates and the individual time exponents for every irrational slope in $[1,2]$.
+
 ## Observable and limitations
 
-The drive enters only the third equation. The solution stays in the central linear branch of Chua's piecewise linear system and attracts nearby solutions with the same phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
+The drive enters only the third equation. Except for Section 11, the solution stays in the central linear branch. The stationary responses attract nearby states with the same phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
 
 The [single-slope experiment](docs/05-crossover.md) proves a resolution crossover at order $|\lambda-\varphi|^{2/3}$. Its covering law is specific to that profile. The [published-example audit](docs/06-audit.md) derives dimension two in two other examples. A five-scale fit for Example 3 still gives 2.5057102 using direct evaluation of the steady Fourier solution.
 
@@ -44,8 +62,11 @@ Python 3.10+ and NumPy suffice for the tests and the numerical audit. Matplotlib
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m src.audit
+python -m src.spectrum 23/10 --depth 24 --limit 4
 python -m scripts.figures
 ```
+
+The spectrum command prints exact binary prefixes of ratios giving dimension 2.3. The intervals contain such ratios, and most numbers inside an interval need not have that dimension. The command evaluates the digit rule, not the infinite forcing.
 
 The [chapter sources](docs/README.md) include all proofs and references. The test suite includes the full $3011^2$ phase grid. Compare [the reference counts](data/example3.csv). The [checks and limitations](CHECKS.md) describe what the tests establish.
 
@@ -64,4 +85,4 @@ print(resonant_indices(6), model.x_bound)
 print(model.forcing(0.1, 0.7), model.response(0.1, 0.7, slope=1.3))
 ```
 
-The seeded example illustrates the construction. No particular pseudorandom seed is claimed to realize the infinite theorem. Every finite Fourier truncation is smooth. Floating-point addition to the golden ratio can already hide the second address digit of the explicit Cantor set.
+The [level-ten example has a computable continuation](docs/10-explicit.md#cor-prefix). It uses the selection rule after the fixed finite prefix. Simply continuing the random stream has no such guarantee. The bit-selection procedure is computationally prohibitive. Every finite Fourier truncation is smooth. Floating-point addition to the golden ratio can already hide the second address digit of the explicit Cantor set.

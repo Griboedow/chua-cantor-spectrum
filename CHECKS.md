@@ -33,3 +33,17 @@ The finite model has three distinct sources of error. The analytical Fourier-tai
 The base-eight example implemented in [src/series.py](src/series.py) uses a uniform amplitude of 1/16. Its full coefficient sum is bounded absolutely for every continuation with coefficients in the design square. The resulting bound on the first coordinate is below 0.323. The almost sure Hölder and lower dimension conclusions require the infinite probability model. The program does not certify a particular seed.
 
 Run `make figure` with Matplotlib installed to regenerate [the illustration](figures/spectrum.png). The website renders the [seven chapters](docs/README.md) from Markdown in this repository.
+
+## Checks for Sections 8–12
+
+| Result | What was checked |
+|---|---|
+| [Mixed scales](docs/08-compact.md) | [Tree tests](tests/test_profile.py) compare cover and mass bounds, including exhaustive occupancy patterns on eight leaves. The proof handles the high bands by transverse 2-variation. The exact equality test uses one array across all slopes and takes its subsequential limit before fixing a slope or resolution. |
+| [One spectrum](docs/09-spectrum.md) | [Digit tests](tests/test_spectrum.py) check prefix feasibility, extreme values and dual binary expansions. The proof includes all threshold levels by countable approximation. Dimensions along the real line refer to the full phase image at rational parameters. |
+| [Computable choices](docs/10-explicit.md) | Conditional means use unconditional normalizing denominators. A tail after conditioning costs at most the reciprocal of the cylinder probability times the unconditional tail. The selection rule is a proof of computability. The repository computes the slope coding and finite prefixes. It does not evaluate the high-dimensional integrals of the infinite selection procedure. |
+| [Switching](docs/11-switching.md) | [Exact arithmetic](tests/test_switching.py) checks the linear inverse, derivatives, time budget, crossing margins, local rank patch and fiber estimates. The threshold is sufficient only. Adding such an overshoot to 1 in binary64 would erase it. |
+| [Observation](docs/12-observation.md) | [Scale and grid checks](tests/test_observation.py) cover the crossover, detuning estimates and convergent strips. The uniform lower bound loses a subpower factor. No finite data series certifies the exponent. |
+
+[Additional exact checks](tests/test_extensions.py) compare the closed formula on binary digit sets against the tree recursion and verify the transfer polynomial, the two nonzero seeded coefficients and the level-ten tail bounds.
+
+The initial seven sections also have an earlier typeset source in the repository. The Markdown chapters are the maintained article. The switching input, the sharp spectrum input and the regularly spaced Cantor example with the time law are distinct constructions.

@@ -1,6 +1,6 @@
 # 2. An explicit Cantor set of maximal slopes
 
-[Article contents](README.md) · Section 2 of 7
+[Article contents](README.md) · Section 2 of 12
 
 Here the clocks run at $(1,\lambda)$ throughout. We first specify a family of short straight segments in a torus chart. Their slopes read a sparse subsequence of the digits of a transverse coordinate. Prescribing two rough coordinates on the remaining digits gives the required dimension. Past visits to the chart can perturb the response, so we bound their increments, not just their amplitudes.
 

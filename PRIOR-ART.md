@@ -30,3 +30,13 @@ The last two claims seem the strongest candidates for an original contribution. 
 The main terms included “fractal dimension of quasi-periodic orbits”, “forced quasi-periodic oscillations”, “Chua”, “frequency ratio”, “prescribed exceptional directions”, “Sobolev dimension distortion”, “Hölder forcing”, “Cantor”, “simultaneous”, “размерность замыкания траектории”, “вынужденные квазипериодические колебания”, “Аникушин”, “Райтманн” and “Чуа”. The search also covered related work on projections and fractional regularity. Much of the material returned under “Cantor spectrum” concerns spectral gaps of quasiperiodic operators, a different observable.
 
 A meaningful challenge to the claimed contribution would be a prior theorem that specializes to a fixed scalar input passed through this family of stable resolvents, prescribing the dimension for **each** slope in a compact set and controlling the complement. A result for almost every parameter does not give that conclusion simply by changing quantifiers.
+
+<a id="extensions"></a>
+
+## Relation of the extensions to prior work
+
+The mixed-scale covering cost in [Section 8](docs/08-compact.md) is a dyadic version of an established dimension profile. See K. J. Falconer, [A capacity approach to box and packing dimensions of projections of sets and exceptional directions](https://doi.org/10.4171/JFG/96), *Journal of Fractal Geometry* 8 (2021), 1–26, and the earlier [projection theorem of Falconer and Howroyd](https://doi.org/10.1017/S0305004100074168). Section 8 gives the kernel comparison directly, so the normalization of the covering cost is explicit.
+
+The mathematical question here concerns a family of stable response operators with a shared input. The mixed-scale argument gives matching bounds for the worst slope, including a construction in that restricted class. The separate table criterion uses finite linear programming and compactness. Its generality comes at the cost of a limit and a search over covers.
+
+The [simultaneous sharp spectrum](docs/09-spectrum.md#thm-full-spectrum), [choice of coefficients](docs/10-explicit.md#thm-computable), [switching example](docs/11-switching.md#thm-switching) and [time estimates](docs/12-observation.md#thm-cantor-time) are additional derivations. The comparison above does not establish priority for these extensions. The conditional expectation method, compactness arguments, fixed point estimates and continued-fraction tools have independent histories.

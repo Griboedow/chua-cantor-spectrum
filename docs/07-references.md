@@ -1,10 +1,12 @@
 # 7. Relation to previous work
 
-[Article contents](README.md) · Section 7 of 7
+[Article contents](README.md) · Section 7 of 12
 
 Quantitative bounds for almost periodic trajectories and the role of frequency arithmetic have a long history [[7](07-references.md#ref-7), [10](07-references.md#ref-10), [8](07-references.md#ref-8), [2](07-references.md#ref-2), [1](07-references.md#ref-1), [6](07-references.md#ref-6)]. In particular, Naito already described drastic changes of dimension under small variations of a frequency parameter [[8, Remark 5](07-references.md#ref-8)]. Our question keeps the forcing on the same two-dimensional torus and the state in $\mathbb R^3$. Even the nonexceptional ratios being compared can all be irrational.
 
 Exceptional parameter estimates obtained by controlling Fourier energy have precedents in projection theory [[9, Proposition 6.1](07-references.md#ref-9)]. Random constructions of maps giving large images of many parallel subspaces occur in [[3, Theorem 1.4](07-references.md#ref-3)], and related simultaneous distortion appears in [[4](07-references.md#ref-4)]. Here the maps are all determined by the same scalar input through the specific resolvent in [(4.3)](04-random.md#eq-rnd-v). The proposed contribution is the realization and converse in this restricted class, including the quantifier over *every* exceptional slope. We make no unconditional claim of priority. The repository records the search scope and limitations.
+
+The references below cover the initial constructions. For the later chapters see also the [profile comparison and scope of the literature check](../PRIOR-ART.md#extensions).
 
 ## References
 
@@ -52,4 +54,4 @@ Exceptional parameter estimates obtained by controlling Fourier energy have prec
 
 ---
 
-[← Published examples](06-audit.md) · [Article contents](README.md)
+[← Published examples](06-audit.md) · [Article contents](README.md) · [Compact sets →](08-compact.md)
