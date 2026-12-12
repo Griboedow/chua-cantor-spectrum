@@ -1,6 +1,6 @@
 # 11. The Cantor law survives switching in Chua's circuit
 
-[Article contents](README.md) · Section 11 of 12
+[Article contents](README.md) · Section 11 of 19
 
 Can the response visit all three linear regions of the circuit and still have dimension $5/2$ precisely on the Cantor set? The construction below makes four transverse crossings per turn of the first clock. They occur far from the phase chart that supplies the fractal lower bound. The response retains a memory of the crossings, so we estimate its effect on pairs of points in that chart.
 

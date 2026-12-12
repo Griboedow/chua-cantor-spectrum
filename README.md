@@ -2,7 +2,29 @@
 
 [Full article and proofs](https://griboedow.github.io/research/chua-cantor-spectrum/docs/README.html) · [По-русски](README.ru.md) · [Literature check](PRIOR-ART.md) · [Proof checks](CHECKS.md)
 
-Two clocks drive a Chua circuit. Vary only the second frequency. One fixed input realizes **every dimension from 2 to 2.5** for the steady trajectory closure. For every $2<t\le 5/2$, the ratios giving exactly $t$ form an irrational Cantor set of dimension $2/(t-1)-4/3$. Each level simultaneously reaches its sharp Hausdorff bound.
+Two clocks drive a Chua circuit. Vary only the second frequency. One signal selects a plain torus, a trefoil tube and a figure-eight tube in successive frequency windows. On an irrational Cantor set the **same signal** gives a trajectory closure containing an open ball. For a $1/10$-Hölder input that set can have dimension $4/5$, the largest possible. The density of the entire steady time law can vary continuously with both the frequency ratio and the physical state.
+
+[Knots and a solid in one system](docs/17-knots.md#cor-knot-solid) · [Sharp bound](docs/14-interior.md#cor-sharp-solid) · [Joint densities](docs/19-critical.md#thm-joint-critical)
+
+## Which measurements distinguish the shapes?
+
+Two drives can have identical Fourier magnitudes and identical second-order statistics at all time lags, yet give a two-dimensional surface in one case and an open set in the other. [Move along the two paths](https://griboedow.github.io/research/chua-cantor-spectrum/docs/15-twins.html#phase-twins) to see how alignment of the phases changes the image.
+
+A stronger [countable construction](docs/15-twins.md#thm-dense-code) hides a choice of dimension $5/2$ or a solid at every ratio on a prescribed countable list. Even all third-order moments coincide. The fourth-order lag function of one coordinate at one irrational ratio identifies the choices within this family.
+
+## Where the boundary lies
+
+| Input regularity | Possible interior in the central response |
+|---|---|
+| $0<\alpha<1/2$ | The largest Hausdorff dimension of the set of ratios is [$1-2\alpha$](docs/14-interior.md#cor-sharp-solid). |
+| $\alpha=1/2$ | [Exactly the at most countable sets](docs/13-volume.md#thm-volume-countable) occur, including dense ones. A continuous density on all of space is impossible. |
+| $\alpha>1/2$ | Every phase image has [volume zero](docs/13-volume.md#thm-volume-bound). |
+
+With only [two sine waves and full switching](docs/16-two-tones.md#thm-two-tones), continuous stationary graphs still project to sets of zero volume. A jump above dimension two would require a neutral scalar exponent and about 12.69% to 14.29% of the time outside the central region. Existence in the remaining parameter range is open. For general two-angle signals even a [collapse to a curve](docs/18-rigidity.md#thm-curve) has a restriction. It can happen at most once unless the drive factors through a single integer angle.
+
+## A continuum of exact dimensions
+
+A different fixed $2/3$-Hölder signal realizes **every dimension from 2 to 2.5** for the steady trajectory closure. For every $2<t\le 5/2$, the ratios giving exactly $t$ form an irrational Cantor set of dimension $2/(t-1)-4/3$. Each level simultaneously reaches its sharp Hausdorff bound.
 
 [Explore the spectrum online](https://griboedow.github.io/research/chua-cantor-spectrum/docs/09-spectrum.html#levels) · [Read the proof](docs/09-spectrum.md#thm-full-spectrum) · [How to select the coefficients](docs/10-explicit.md#cor-computable-spectrum)
 
@@ -50,7 +72,7 @@ Two Cantor sets of frequency ratios can have the same Hausdorff dimension zero a
 
 ## Observable and limitations
 
-The drive enters only the third equation. Except for Section 11, the solution stays in the central linear branch. The stationary responses attract nearby states with the same phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
+The drive enters only the third equation. Sections 11, 16 and 18 also consider switching. In the small central constructions the stationary responses attract nearby states at equal phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
 
 The [single-slope experiment](docs/05-crossover.md) proves a resolution crossover at order $|\lambda-\varphi|^{2/3}$. Its covering law is specific to that profile. The [published-example audit](docs/06-audit.md) derives dimension two in two other examples. A five-scale fit for Example 3 still gives 2.5057102 using direct evaluation of the steady Fourier solution.
 
@@ -62,6 +84,7 @@ Python 3.10+ and NumPy suffice for the tests and the numerical audit. Matplotlib
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m src.audit
+python -m src.twins
 python -m src.spectrum 23/10 --depth 24 --limit 4
 python -m scripts.figures
 ```

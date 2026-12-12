@@ -1,6 +1,6 @@
 # 6. Exact dimensions in two published Chua examples
 
-[Article contents](README.md) · Section 6 of 12
+[Article contents](README.md) · Section 6 of 19
 
 In Examples 1 and 3 of [[1, Sections 5.1 and 5.3](07-references.md#ref-1)], the phases, in radians, evolve as $(a,b)=(t,\varphi t)$ with $\varphi=(1+\sqrt{5})/2$. We allow any irrational ratio $\lambda$ in place of $\varphi$. Both examples drive the second and third coordinates. Using $\mathbb T=\mathbb R/(2\pi\mathbb Z)$ and the Weierstrass series of [[1, Eq. (32)](07-references.md#ref-1)], write
 

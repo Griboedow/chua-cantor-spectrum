@@ -1,6 +1,6 @@
 # 3. How large can the exceptional set be?
 
-[Article contents](README.md) · Section 3 of 12
+[Article contents](README.md) · Section 3 of 19
 
 Fix a single profile $f\in C^\alpha(\mathbb T^2)$, $1/2<\alpha<1$. Write $S_\lambda=U_\lambda(\mathbb T^2)$ for the phase image of the stable linear response. At irrational slopes this is the orbit closure. The estimates use only exponential stability of $B$. Write $N_r$ for the covering number by radius-$r$ balls.
 

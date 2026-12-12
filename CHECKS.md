@@ -47,3 +47,19 @@ Run `make figure` with Matplotlib installed to regenerate [the illustration](fig
 [Additional exact checks](tests/test_extensions.py) compare the closed formula on binary digit sets against the tree recursion and verify the transfer polynomial, the two nonzero seeded coefficients and the level-ten tail bounds.
 
 The initial seven sections also have an earlier typeset source in the repository. The Markdown chapters are the maintained article. The switching input, the sharp spectrum input and the regularly spaced Cantor example with the time law are distinct constructions.
+
+## Checks for Sections 13–19
+
+[The additional tests](tests/test_solids.py) run under the same test command. [The phase comparison](src/twins.py) is also runnable with `python -m src.twins`. It computes the discrete transverse spectra in Sections 15.1 and 15.5 and prints the phase factors visible at the next order.
+
+| Result | Main issue checked |
+|---|---|
+| [Countable sets](docs/13-volume.md#thm-volume-countable) | A regular Hilbert subdivision cannot absorb every perturbation. Enlarged squares supply margins, and recursively filling the gaps is used for absolute continuity of the whole law. The test checks the first 100 level budgets with rational arithmetic. |
+| [Solid responses](docs/14-interior.md#thm-solid) | Conditioning on all clock readings requires preserving even the later readings. The clock direction has a nonzero third component so a second-order equation on the lifted time interval preserves that projection everywhere. The test checks the initial jet. |
+| [Equal spectra](docs/15-twins.md#thm-dense-code) | Discrete tests check coverage of all Hilbert cells, equality of spectral matrices, higher-order phase ratios, the inverse jet and the core Jacobian. Every finite polygon is still one-dimensional. The countable theorem uses an infinite construction and complete lag functions. |
+| [Two tones](docs/16-two-tones.md#thm-two-tones) | Numerical checks repeat the cone, the common metric, its two null directions, the occupation bound, transfer residues and the contraction estimate. The scalar reduction and rectifiability arguments are analytic. |
+| [Knots](docs/17-knots.md#thm-knot-program) | The tests include the frame determinant for a round core. In the proof the transverse derivative becomes small under detuning, while the other derivative retains a forcing term. Its support is essential for controlling a tube. There is no computed mode budget for an arbitrary knot. |
+| [Collapse](docs/18-rigidity.md#thm-curve) | The proof treats zero velocity separately from moving phase charts. The topological obstruction concerns a continuous stationary map. It makes no claim about arbitrary discontinuous invariant sets. |
+| [Joint continuity at equality](docs/19-critical.md#thm-joint-critical) | The logarithmic allowance pays for growing moments and parameter nets. The test checks the prescribed free-digit counts on a finite range. A regular set of positive critical Hausdorff measure is outside this proof. |
+
+The Gaussian constructions prove existence. The computer checks neither choose the infinite random realization nor certify any limiting dimension. All new chapters are research drafts.

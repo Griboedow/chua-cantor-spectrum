@@ -1,6 +1,6 @@
 # 10. A computable input for a positive-dimensional Cantor set
 
-[Article contents](README.md) · Section 10 of 12
+[Article contents](README.md) · Section 10 of 19
 
 For the base-eight set in [Corollary 4.4](04-random.md#cor-positive-cantor) we can specify every bit of a single input attaining dimension $11/5$. The rule uses integrals over coefficient boxes to choose between zero and one. It requires no random seed. Its cost grows extremely quickly, so the finite experiments in this project use a separate numerical model.
 

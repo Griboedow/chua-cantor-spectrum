@@ -1,6 +1,6 @@
 # 12. Resolving a whole Cantor set and timing the observation
 
-[Article contents](README.md) · Section 12 of 12
+[Article contents](README.md) · Section 12 of 19
 
 How small a feature must we resolve to distinguish a frequency ratio in a Cantor set from one in a nearby gap? How long must a *single* trajectory run to show that feature? The two questions have different answers. Distance to the Cantor set controls the covering exponent. Continued fractions of the actual frequency ratio also enter the observation time.
 
@@ -282,4 +282,4 @@ The time estimates concern the exact stationary solution. A bounded speed permit
 
 ---
 
-[← Switching in Chua's circuit](11-switching.md) · [Article contents](README.md)
+[← Switching in Chua’s circuit](11-switching.md) · [Article contents](README.md) · [Volume bounds →](13-volume.md)

@@ -2,7 +2,12 @@
 
 Research draft · 12 December 2026 · [По-русски](../README.ru.md)
 
-Two clocks drive a Chua circuit. Keep the input fixed and turn only the second clock. One input realizes **every dimension from 2 to 2.5** for the closure of a steady trajectory. For each value above two, the ratios giving exactly that value form a Cantor set of irrational numbers. The larger the jump, the smaller the set can be. One construction reaches the sharp Hausdorff bound at every level at once.
+Two clocks drive one Chua circuit. Choose an ordinary torus, a trefoil tube and a figure-eight tube by turning only the second clock. The same signal also gives a solid closure on a Cantor set of ratios. In another experiment the geometry changes even though every entry of the lagged correlation matrix stays fixed.
+
+* **One input, several knots and a solid.** Start with [Corollary 17.3](17-knots.md#cor-knot-solid), then read [the critical Cantor construction](19-critical.md#thm-joint-critical).
+* **What spectra miss.** Compare [two signals](15-twins.md#thm-twin), then see how [third-order statistics can fail](15-twins.md#thm-dense-code) even with perfect measurements.
+* **Two pure tones.** [The switching circuit](16-two-tones.md#thm-two-tones) has a necessary time window for a jump. [Two amplitude regimes](16-two-tones.md#thm-tone-regimes) admit a complete list of minimal sets.
+* **All dimensions from 2 to 2.5.** A separate input realizes a continuum of sharp Cantor levels.
 
 [See the spectrum](09-spectrum.md#thm-full-spectrum) · [Compare two Cantor sets](08-compact.md#two-compact-sets) · [Find the observation time](12-observation.md#thm-cantor-time)
 
@@ -20,6 +25,13 @@ Two clocks drive a Chua circuit. Keep the input fixed and turn only the second c
 10. [A computable input for a positive-dimensional Cantor set](10-explicit.md)
 11. [The Cantor law survives switching in Chua's circuit](11-switching.md)
 12. [Resolving a whole Cantor set and timing the observation](12-observation.md)
+13. [When can two clocks fill a volume?](13-volume.md)
+14. [A sharp Cantor set of solid responses](14-interior.md)
+15. [Equal spectra, different interiors](15-twins.md)
+16. [What two sinusoids can do after switching](16-two-tones.md)
+17. [Choosing the knot by changing the frequency](17-knots.md)
+18. [How often can a response collapse to a curve?](18-rigidity.md)
+19. [A critical Cantor set with jointly continuous time laws](19-critical.md)
 
 ## How large can one level be?
 
@@ -55,6 +67,6 @@ Section [1](01-system.md) specifies the dynamics and observable. Section [2](02-
 
 ## Scope
 
-The conclusions concern the projection onto the three circuit coordinates. The central response model applies throughout except for the switching construction in Section 11. The claims concern stationary responses. They do not establish chaos or global attraction. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
+The conclusions concern the projection onto the three circuit coordinates. The stable central response model applies unless switching is explicitly allowed, as in Sections 11, 16 and 18. The distinction between a physical orbit closure, an invariant graph and a time law matters throughout. A fractal image alone establishes neither chaos nor global attraction. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
 
 [Start with the system and observable →](01-system.md) · [Verification notes](../CHECKS.md) · [Related literature](../PRIOR-ART.md)

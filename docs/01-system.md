@@ -1,6 +1,6 @@
 # 1. System and observable
 
-[Article contents](README.md) · Section 1 of 12
+[Article contents](README.md) · Section 1 of 19
 
 Use radians on $\mathbb T=\mathbb R/(2\pi\mathbb Z)$ and write $\omega_\lambda=(1,\lambda)$, $D_\lambda=\omega_\lambda\cdot\nabla$. Fix a real function $f$ on $\mathbb T^2$. Consider the parameters and piecewise linear characteristic of [[1](07-references.md#ref-1)] with input in channel three,
 
