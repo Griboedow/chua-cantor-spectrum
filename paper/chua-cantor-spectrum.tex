@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{11344B}
+\definecolor{sea}{HTML}{006862}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Cantor sets of exceptional frequency ratios in a forced Chua system}}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\pagestyle{myheadings}
+\markright{\small\textsf{CHUA SYSTEM \quad / \quad EXCEPTIONAL FREQUENCY RATIOS}}
+\begin{document}
+\thispagestyle{plain}
+\noindent\textcolor{sea}{\sffamily\bfseries RESEARCH DRAFT \quad / \quad 12 DECEMBER 2026}
+\par\vspace{3mm}
+{\noindent\color{ink}\LARGE\bfseries Cantor sets of exceptional frequency ratios\\[3pt]
+in a forced Chua system\par}
+\vspace{3mm}
+\noindent\rule{\linewidth}{0.5pt}
+\par\medskip
+\noindent
+Fix a scalar two-phase input and vary only the speed of the second clock.
+Which ratios make the closure of the steady response fractal in physical
+space? We give an explicit $2/3$-H\"older input for which the dimension
+equals $5/2$ precisely on an uncountable Cantor set and equals two at
+all other irrational ratios. A second construction realizes dimension
+$11/5$ on a Cantor set of dimension $1/3$. In both cases the Hausdorff
+and box dimensions agree. The response is locally exponentially stable.
+
+\paragraph{Main result.}
+Let $1/2<\alpha<1$. Among nonempty compact sets of irrational ratios,
+exactly the sets of \emph{packing dimension zero} can support the
+maximum $1+1/\alpha$ everywhere with dimension two at every other
+irrational ratio, for a single $C^\alpha$ input in the central branch.
+More generally, if $E$ has equal Hausdorff and packing dimension
+$d<2(1-\alpha)$, the largest common dimension one can attain on $E$ is
+\[
+ \boxed{\quad 1+\frac{1}{\alpha+d/2}\quad}.
+\]
+Indeed the upper bound follows by solving \eqref{eq:slope-H} for $b$.
+The construction in Theorem~\ref{thm:rnd-packing} attains it
+simultaneously on $E$ and gives dimension two off $E$. In this statement
+$E$ is again nonempty and compact and the phase-image convention below
+also permits rational parameters. Randomness is used to choose a single
+profile once. The evolution is deterministic thereafter.
+
+\begin{center}
+\includegraphics[width=.94\linewidth]{../figures/spectrum.png}
+\end{center}
+\vspace{-1mm}
+{\small\noindent A. Sample points from the fiber with slope $\varphi$ in Section~\ref{sec:explicit}.
+B. The sharp bound for $\alpha=2/3$ and $\dim_{\rm H} E=\dim_{\rm P} E=d<2/3$.\par}
+
+\paragraph{Reading guide.}
+Section~\ref{sec:setup} specifies the dynamics and observable.
+Section~\ref{sec:explicit} gives the fully explicit construction.
+Sections~\ref{sec:direction-bound} and \ref{sec:random} prove the size
+bounds and the simultaneous realization theorem, including the endpoint
+characterization in Corollary~\ref{cor:rnd-characterization}.
+Section~\ref{sec:crossover} quantifies the resolution and time needed to
+detect an isolated exceptional slope. Section~\ref{sec:audit} returns
+to the motivation, Examples 1 and 3 of \cite{ARR19}. Their exact
+dimension is two even though a five-scale regression for Example 3
+can give $2.51$.
+
+\paragraph{Scope.}
+The conclusions concern the projection onto the three circuit coordinates.
+The examples use a rough input and remain in one linear branch. They
+do not establish chaotic dynamics, switching, or the dimension of a global
+attractor. This is a working manuscript. The accompanying tests check
+finite identities and computations. They do not certify the proofs.
+
+\clearpage
+\section{System and observable}\label{sec:setup}
+Use radians on $\mathbb T=\mathbb R/(2\pi\mathbb Z)$ and write
+$\omega_\lambda=(1,\lambda)$, $D_\lambda=\omega_\lambda\cdot\nabla$.
+Fix a real function $f$ on $\mathbb T^2$. Consider the parameters and
+piecewise linear characteristic of \cite{ARR19} with input in channel three,
+\begin{equation}\label{eq:chua}
+\begin{split}
+ \dot\theta&=\omega_\lambda,\qquad
+ h(x)=x-0.4(|x+1|-|x-1|),\\
+ \dot x&=1.4(y-x+h(x)),\qquad \dot y=x-y+z,\qquad
+ \dot z=-2.2y-4.8z+f(\theta).
+\end{split}
+\end{equation}
+Only in Section~\ref{sec:audit} do we restore the second input channel.
+On $|x|<1$ the vector $u=(x,y,z)^{\mathsf T}$ obeys $\dot u=Bu+e_3 f$
+where $e_j$ denotes a standard basis vector and
+\[
+ B=\begin{pmatrix}-1.12&1.4&0\\1&-1&1\\0&-2.2&-4.8\end{pmatrix},
+ \qquad D(s)=\det(sI-B)=s^3+6.92s^2+12.096s+1.12 .
+\]
+For $P=\left(\begin{smallmatrix}3&0&1\\0&3&0\\1&0&3\end{smallmatrix}\right)$
+the leading minors of $-B^{\mathsf T}P-PB-P/20$ are
+$657/100$, $26869/2000$, $559669/25000$. Thus $u^{\mathsf T}Pu$
+decays at rate at least $1/20$ along the homogeneous equation.
+The extreme eigenvalues of $P$ are $2,4$, so
+\begin{equation}\label{eq:decay}
+ \|e^{Bt}\|_2\le\sqrt2\,e^{-t/40}\qquad(t\ge0).
+\end{equation}
+For continuous $f$ define the steady map and its image by
+\begin{equation}\label{eq:response}
+ U_\lambda(\theta)=\int_0^\infty e^{Bt}e_3
+       f(\theta-t\omega_\lambda)\,dt,\qquad
+ S_\lambda=U_\lambda(\mathbb T^2)\subset\mathbb R^3 .
+\end{equation}
+Along each phase line this is the unique bounded entire linear response
+by variation of constants and \eqref{eq:decay}. For
+$\|f\|_\infty<1/(40\sqrt2)$ it lies strictly inside the central region,
+uniformly in $\lambda$. A sufficiently small perturbation of the state at
+the same phases stays there by \eqref{eq:decay} and converges exponentially.
+Section~\ref{sec:audit} gives the stronger sufficient condition
+$\|f\|_\infty<0.8$. All constructions permit arbitrary further scaling
+by a positive factor less than one.
+
+For irrational $\lambda$, every forward phase orbit is dense by irrational
+rotation, so its steady state trajectory has closure $S_\lambda$.
+The time distribution equals the image of normalized Haar area by unique
+ergodicity. At a rational slope a single steady trajectory is periodic
+and $C^1$, hence has dimension at most one. Its closure can be strictly
+smaller than $S_\lambda$.
+
+We write $\dim_{\rm H}$ for Hausdorff dimension, $\dim_{\rm P}$ for
+packing dimension and $\underline{\dim}_{\rm B},\overline{\dim}_{\rm B}$
+for the lower and upper limits of
+$\log N_\varepsilon/\log(1/\varepsilon)$ with Euclidean covering balls.
+For $f\in C^\alpha=C^{0,\alpha}$, $0<\alpha\le1$, the integral gives
+a uniform $\alpha$-H\"older bound in the phases.
+The flow derivative $D_\lambda U_\lambda=BU_\lambda+e_3 f$ is continuous
+and bounded. In coordinates $(t,r)\mapsto(t,r+\lambda t)$ a square of
+side $2\pi$ covers the torus. Rectangles of sides $\varepsilon$ and
+$\varepsilon^{1/\alpha}$ have images of diameter $O(\varepsilon)$,
+so $\overline{\dim}_{\rm B} S_\lambda\le 1+1/\alpha$.
+In particular a finite Fourier series always gives dimension at most two.
+
+\input{sections/cantor}
+\input{sections/bound}
+\input{sections/random}
+\input{sections/crossover}
+\input{sections/audit}
+
+\section{Relation to previous work}
+Quantitative bounds for almost periodic trajectories and the role of
+frequency arithmetic have a long history
+\cite{Naito96,Rynne,Naito98,Anikushin,ARR19,KR}.
+In particular, Naito already described drastic changes of dimension
+under small variations of a frequency parameter
+\cite[Remark~5]{Naito98}. Our question keeps the forcing on the same
+two-dimensional torus and the state in $\mathbb R^3$. Even the
+nonexceptional ratios being compared can all be irrational.
+
+Exceptional parameter estimates obtained by controlling Fourier energy
+have precedents in projection theory \cite[Proposition~6.1]{PS}.
+Random constructions of maps giving large images of many parallel
+subspaces occur in \cite[Theorem~1.4]{BMT}, and related simultaneous
+distortion appears in \cite{BTW}. Here the maps are all determined
+by the same scalar input through the specific resolvent in
+\eqref{eq:rnd-v}. The proposed contribution is the realization and
+converse in this restricted class, including the quantifier over
+\emph{every} exceptional slope. We make no unconditional claim of
+priority. The repository records the search scope and limitations.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{ARR19} M. Anikushin, V. Reitmann and A. Romanov.
+\href{https://www.researchgate.net/publication/334107997_Analytical_and_Numerical_Estimates_of_the_Fractal_Dimension_of_Forced_Quasiperiodic_Oscillations_in_Control_Systems}{Analytical and numerical estimates of the fractal dimension of forced quasiperiodic oscillations in control systems}.
+\emph{Differential Equations and Control Processes}, no.~2 (2019), 162--183
+(in Russian).
+\bibitem{Anikushin} M. Anikushin.
+\href{https://doi.org/10.1134/S1063454119030038}{On the Liouville phenomenon in estimates of fractal dimensions of forced quasi-periodic oscillations}.
+\emph{Vestnik St. Petersburg University, Mathematics} 52 (2019).
+\bibitem{BMT} Z. M. Balogh, R. Monti and J. T. Tyson.
+\href{https://cvgmt.sns.it/media/doc/paper/339/sobolev-exceptional.pdf}{Frequency of Sobolev and quasiconformal dimension distortion}.
+\emph{J. Math. Pures Appl.} 99 (2013), 125--149.
+\bibitem{BTW} Z. M. Balogh, J. T. Tyson and K. Wildrick.
+\href{https://arxiv.org/abs/1601.07205}{Quasiconformal mappings that highly distort dimensions of many parallel lines}.
+arXiv:1601.07205.
+\bibitem{FrizVictoir} P. Friz and N. Victoir.
+\href{https://arxiv.org/abs/math/0511520}{A variation embedding theorem and applications}.
+arXiv:math/0511520, Theorem~2.
+\bibitem{KR} N. V. Kuznetsov and V. Reitmann.
+\href{https://doi.org/10.1007/978-3-030-50987-3_4}{Dimensional aspects of almost periodic dynamics}.
+In \emph{Attractor Dimension Estimates for Dynamical Systems}, Springer
+(2020), 149--190.
+\bibitem{Naito96} K. Naito.
+\href{https://doi.org/10.1017/S014338570000910X}{Fractal dimensions of almost periodic attractors}.
+\emph{Ergodic Theory Dynam. Systems} 16 (1996).
+\bibitem{Naito98} K. Naito.
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1031-12.pdf}{Lower estimates of dimensions for quasi periodic orbits}.
+\emph{RIMS K\^oky\^uroku} 1031 (1998), 110--125.
+\bibitem{PS} Y. Peres and W. Schlag.
+\href{https://gauss.math.yale.edu/~ws442/papers/yuval_duke.pdf}{Smoothness of projections, Bernoulli convolutions, and the dimension of exceptions}.
+\emph{Duke Math. J.} 102 (2000).
+\bibitem{Rynne} B. P. Rynne.
+\href{https://doi.org/10.1017/S0143385798120886}{The fractal dimension of quasi-periodic orbits}.
+\emph{Ergodic Theory Dynam. Systems} 18 (1998).
+\end{thebibliography}
+\end{document}
