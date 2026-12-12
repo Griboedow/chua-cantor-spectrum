@@ -1,22 +1,22 @@
 # Verification notes
 
-The [manuscript](paper/chua-cantor-spectrum.pdf) contains the arguments. These notes identify the steps most likely to go wrong. The tests exercise finite consequences and arithmetic. They cannot establish infinite-dimensional probability statements or limits of covering exponents.
+The [article](docs/README.md) contains the arguments. These notes identify the steps most likely to go wrong. The tests exercise finite consequences and arithmetic. They cannot establish infinite-dimensional probability statements or limits of covering exponents.
 
 ## Mathematical checks
 
 | Step | Check performed |
 |---|---|
-| Central branch, §1 | Recomputed the characteristic polynomial and the three leading minors of the Lyapunov inequality with rational arithmetic. The norm bound follows from a positive quadratic form, so diagonalizability alone is never used to bound the Euclidean operator norm. |
-| Cantor addresses, §2.1 | Check that digit tails cannot cancel a first difference, that the rational approximation contradicts the quadratic norm estimate, and that fixing the square positions costs only a sublinear number of bits. Interpolation can decrease across a gap. |
-| Arc, §2.2 | Both first-level triangles lie in the parent and their cones at the common endpoint have a positive angle. Separation after filling gaps is used only for pairs in the residual closed set. |
-| Profile, §2.3 | The cubic factor has derivative bounded by **13** on the full support. The endpoint value at s = 2 and real arc coordinate 1 rules out 12. The corrected bound lies well within the stated margin. |
-| Recurrence, §2.4 | Excluded returns through all six copies up to time 10,000. The tail has to be small in the fiber metric. Merely bounding its amplitude would leave a gap at arbitrarily small scales. |
-| Smoothing, §2.5 | Integration by parts is localized near the rough set. The reciprocal of the speed difference is used only where it is bounded. The alternating copies leave a single contributing pair in the rank certificate. |
-| Exceptional directions, §3 | Kept Hausdorff and packing claims separate. The first uses infinitely many high-energy bands. The second uses a lower covering bound at every sufficiently small scale. At the endpoint positive lower content forces a countable exceptional set. |
-| Simultaneity, §4 | The interpolation lemma isolates several pairs even if they reuse the same random coefficients. A high moment controls a deterministic net of slopes. The probability-one intersection is countable. No uncountable intersection of pointwise probability-one events is taken. |
-| Compact sets, §4.4 | Independent packets can be conditioned on. The extra denominator prevents smaller pieces from exceeding the target dimension. Every sufficiently fine countable cover contains a piece through each given point. |
-| Detuning, §5 | The lower bound uses separated product blocks and a two-dimensional intermediate value theorem. Closeness in Hausdorff distance by itself would only control coarse scales. Bounded partial quotients are required for the uniform time comparison. |
-| Published examples, §6 | The impulse responses to channels two and three are nonnegative in the first coordinate, giving confinement for the complete solution and for zero initial state. Fourier support gives a summable derivative series and a nonzero rank minor. The decaying transient costs at most order log(1/epsilon)/epsilon additional boxes. |
+| [Central branch, §1](docs/01-system.md) | Recomputed the characteristic polynomial and the three leading minors of the Lyapunov inequality with rational arithmetic. The norm bound follows from a positive quadratic form, so diagonalizability alone is never used to bound the Euclidean operator norm. |
+| [Cantor addresses, §2.1](docs/02-cantor.md) | Check that digit tails cannot cancel a first difference, that the rational approximation contradicts the quadratic norm estimate, and that fixing the square positions costs only a sublinear number of bits. Interpolation can decrease across a gap. |
+| [Arc, §2.2](docs/02-cantor.md) | Both first-level triangles lie in the parent and their cones at the common endpoint have a positive angle. Separation after filling gaps is used only for pairs in the residual closed set. |
+| [Profile, §2.3](docs/02-cantor.md) | The cubic factor has derivative bounded by **13** on the full support. The endpoint value at s = 2 and real arc coordinate 1 rules out 12. The corrected bound lies well within the stated margin. |
+| [Recurrence, §2.4](docs/02-cantor.md) | Excluded returns through all six copies up to time 10,000. The tail has to be small in the fiber metric. Merely bounding its amplitude would leave a gap at arbitrarily small scales. |
+| [Smoothing, §2.5](docs/02-cantor.md) | Integration by parts is localized near the rough set. The reciprocal of the speed difference is used only where it is bounded. The alternating copies leave a single contributing pair in the rank certificate. |
+| [Exceptional directions, §3](docs/03-bound.md) | Kept Hausdorff and packing claims separate. The first uses infinitely many high-energy bands. The second uses a lower covering bound at every sufficiently small scale. At the endpoint positive lower content forces a countable exceptional set. |
+| [Simultaneity, §4](docs/04-random.md) | The interpolation lemma isolates several pairs even if they reuse the same random coefficients. A high moment controls a deterministic net of slopes. The probability-one intersection is countable. No uncountable intersection of pointwise probability-one events is taken. |
+| [Compact sets, §4.4](docs/04-random.md) | Independent packets can be conditioned on. The extra denominator prevents smaller pieces from exceeding the target dimension. Every sufficiently fine countable cover contains a piece through each given point. |
+| [Detuning, §5](docs/05-crossover.md) | The lower bound uses separated product blocks and a two-dimensional intermediate value theorem. Closeness in Hausdorff distance by itself would only control coarse scales. Bounded partial quotients are required for the uniform time comparison. |
+| [Published examples, §6](docs/06-audit.md) | The impulse responses to channels two and three are nonnegative in the first coordinate, giving confinement for the complete solution and for zero initial state. Fourier support gives a summable derivative series and a nonzero rank minor. The decaying transient costs at most order log(1/epsilon)/epsilon additional boxes. |
 
 ## Executable checks
 
@@ -32,4 +32,4 @@ The finite model has three distinct sources of error. The analytical Fourier-tai
 
 The base-eight example implemented in [src/series.py](src/series.py) uses a uniform amplitude of 1/16. Its full coefficient sum is bounded absolutely for every continuation with coefficients in the design square. The resulting bound on the first coordinate is below 0.323. The almost sure Hölder and lower dimension conclusions require the infinite probability model. The program does not certify a particular seed.
 
-To regenerate the figure and the manuscript, run `make paper` with Matplotlib and Tectonic installed. Compilation requires the TeX bundle or a first run with access to its package cache. PDF metadata can change between builds.
+Run `make figure` with Matplotlib installed to regenerate [the illustration](figures/spectrum.png). The website renders the [seven chapters](docs/README.md) from Markdown in this repository.
