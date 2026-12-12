@@ -1,6 +1,6 @@
 # 1. System and observable
 
-[Article contents](README.md) · Section 1 of 19
+[Article contents](README.md) · Section 1 of 25
 
 Use radians on $\mathbb T=\mathbb R/(2\pi\mathbb Z)$ and write $\omega_\lambda=(1,\lambda)$, $D_\lambda=\omega_\lambda\cdot\nabla$. Fix a real function $f$ on $\mathbb T^2$. Consider the parameters and piecewise linear characteristic of [[1](07-references.md#ref-1)] with input in channel three,
 
@@ -16,7 +16,7 @@ h(x)=x-0.4(|x+1|-|x-1|),\\
 \tag{1.1}
 $$
 
-Only in Section [6](06-audit.md) do we restore the second input channel. On $|x|<1$ the vector $u=(x,y,z)^{\mathsf T}$ obeys $\dot u=Bu+e_3 f$ where $e_j$ denotes a standard basis vector and
+Sections [6](06-audit.md), [20](20-velocity.md) and [23](23-records.md) also use the second input channel. On $|x|<1$ the vector $u=(x,y,z)^{\mathsf T}$ obeys $\dot u=Bu+e_3 f$ where $e_j$ denotes a standard basis vector and
 
 $$
 B=\begin{pmatrix}-1.12&1.4&0\\1&-1&1\\0&-2.2&-4.8\end{pmatrix},

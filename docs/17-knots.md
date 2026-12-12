@@ -1,6 +1,6 @@
 # 17. Choosing the knot by changing the frequency
 
-[Article contents](README.md) · Section 17 of 19
+[Article contents](README.md) · Section 17 of 25
 
 Imagine turning a single dial through irrational ratios. In one interval the trajectory winds densely around the surface of an ordinary doughnut. In another the doughnut has a trefoil tied in it. Further along it has a figure-eight knot. All three surfaces have dimension two. Even their intrinsic topology is the same. Their placement in the three circuit coordinates distinguishes them.
 

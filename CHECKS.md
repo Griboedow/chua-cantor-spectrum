@@ -63,3 +63,18 @@ The initial seven sections also have an earlier typeset source in the repository
 | [Joint continuity at equality](docs/19-critical.md#thm-joint-critical) | The logarithmic allowance pays for growing moments and parameter nets. The test checks the prescribed free-digit counts on a finite range. A regular set of positive critical Hausdorff measure is outside this proof. |
 
 The Gaussian constructions prove existence. The computer checks neither choose the infinite random realization nor certify any limiting dimension. All new chapters are research drafts.
+
+## Checks for Sections 20–25
+
+Run `make check` for the whole suite. Run `python -m src.prediction` for the two columns of root limits in Section 25. [The implementation](src/prediction.py) also provides the linear weights in order from oldest reading to newest. Polynomial division in floating point is suitable for moderate orders. Its accuracy can deteriorate with order, step and measurement noise.
+
+| Argument reviewed | Finite cross-check or scope |
+|---|---|
+| [Velocity](docs/20-velocity.md#thm-velocity-lags) | Check the terminating decimal cancellation and the surviving phase of a repeating decimal. The graph-to-image step for the three specified coordinates needs the projection argument (20.8). |
+| [Delay laws](docs/21-delays.md#thm-delays) | Check the frequency multiplier and exact worst-case noise gain of the binomial rule. The probability-one construction controls an uncountable set of time patterns via nets. Fourier weights in the phase variables give the full-dimensional fibers. |
+| [Memory](docs/22-memory.md#thm-memory) | Compare moment coordinates and transfer coefficients. The proof uses the compactness of bounded sensor sets in the weak topology after retaining one nonzero coordinate. It does not assert a density on Hilbert space. |
+| [Finite records](docs/23-records.md#thm-records) | Numerically integrate the three truncated scalar convolutions for two test ratios. Compare their recombination with the full resolvent and translation factors. Support localization of the prepared state is essential. |
+| [Packing criterion](docs/24-criterion.md#thm-criterion) | Check the last possible polynomial identity for rank by rational arithmetic. The necessity proof uses a submeasure of positive mass. The sufficiency proof uses deterministic ratio nets of bounded variation before taking expectations. |
+| [Prediction](docs/25-prediction.md#thm-prediction) | Compare both rate formulas to cosine extrema, the block mesh to its inverse-square scale, and the residuals through degree 12 to their polynomial bounds at several horizons. The lower bound needs the entropy estimate for the modified amplitudes of (25.1). |
+
+[Tests of observation identities](tests/test_readings.py) · [Prediction tests](tests/test_prediction.py)

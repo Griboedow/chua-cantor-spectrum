@@ -1,6 +1,6 @@
 # 14. A sharp Cantor set of solid responses
 
-[Article contents](README.md) · Section 14 of 19
+[Article contents](README.md) · Section 14 of 25
 
 A dense wire can have a solid closure. How large can the set of frequency ratios be if each closure must contain a ball, with the time spent in small regions described by a continuous density? The bound from [Section 13](13-volume.md#thm-volume-bound) is attained.
 

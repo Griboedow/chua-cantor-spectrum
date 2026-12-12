@@ -1,6 +1,6 @@
 # 8. Which compact sets support a prescribed dimension?
 
-[Article contents](README.md) · Section 8 of 19
+[Article contents](README.md) · Section 8 of 25
 
 Two Cantor sets can both have Hausdorff dimension zero and packing dimension one third, yet the best Hausdorff dimension guaranteed at every one of their frequencies can differ. At $\alpha=2/3$ the examples below give $11/5$ and $38/17$. The difference comes from how the free digits are distributed across scales.
 

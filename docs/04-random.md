@@ -1,6 +1,6 @@
 # 4. Prescribing a compact set of exceptional directions
 
-[Article contents](README.md) · Section 4 of 19
+[Article contents](README.md) · Section 4 of 25
 
 We now allow the exceptional set to have positive dimension. The same realization of a random Fourier series works for every direction, including all the points of the prescribed compact set.
 

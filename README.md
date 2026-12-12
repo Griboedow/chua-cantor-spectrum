@@ -1,10 +1,22 @@
 # Cantor sets of exceptional frequency ratios in a forced Chua system
 
-[Full article and proofs](https://griboedow.github.io/research/chua-cantor-spectrum/docs/README.html) · [По-русски](README.ru.md) · [Literature check](PRIOR-ART.md) · [Proof checks](CHECKS.md)
+[Full article and proofs](https://griboedow.github.io/research/chua-cantor-spectrum/docs/README.html) · [Literature check](PRIOR-ART.md) · [Proof checks](CHECKS.md)
 
 Two clocks drive a Chua circuit. Vary only the second frequency. One signal selects a plain torus, a trefoil tube and a figure-eight tube in successive frequency windows. On an irrational Cantor set the **same signal** gives a trajectory closure containing an open ball. For a $1/10$-Hölder input that set can have dimension $4/5$, the largest possible. The density of the entire steady time law can vary continuously with both the frequency ratio and the physical state.
 
 [Knots and a solid in one system](docs/17-knots.md#cor-knot-solid) · [Sharp bound](docs/14-interior.md#cor-sharp-solid) · [Joint densities](docs/19-critical.md#thm-joint-critical)
+
+## Two hidden angles and a hundred readings
+
+At the golden ratio, one specially constructed voltage is analytic in time. **Any hundred distinct samples have a smooth density in a hundred dimensions** under uniform initial phase. The same holds for any finite number of samples. Almost every such record leaves a set of possible initial phases of Hausdorff dimension two. The infinite sampled past recovers the phase exactly.
+
+[Delay theorem](docs/21-delays.md#thm-delays) · [Sharp prediction rate for a variant](docs/25-prediction.md#thm-prediction) · [Which compact sets of ratios work?](docs/24-criterion.md#thm-criterion)
+
+| Experiment | Conclusion |
+|---|---|
+| Record one state and two velocities in the original examples | Changing the delay from $1/10$ to $1/9$ of a turn changes the dimension [from $7/3$ to $5/2$](docs/20-velocity.md#cor-three-velocity). |
+| Observe a complete continuous trace with unknown forcing | [Exactly matching records](docs/23-records.md#thm-records) can hide distinct asymptotic dimensions at the measured ratio itself. |
+| Store one signal in a bank of decaying memories | [The state is a topological torus](docs/22-memory.md#thm-memory) of infinite Hausdorff dimension on an explicit Cantor set. Every bounded linear surjection onto a finite-dimensional space yields a smooth density there. |
 
 ## Which measurements distinguish the shapes?
 
@@ -72,7 +84,7 @@ Two Cantor sets of frequency ratios can have the same Hausdorff dimension zero a
 
 ## Observable and limitations
 
-The drive enters only the third equation. Sections 11, 16 and 18 also consider switching. In the small central constructions the stationary responses attract nearby states at equal phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
+The default drive enters the third equation. The published examples in Sections 6, 20 and 23 also drive the second equation. Sections 11, 16 and 18 also consider switching. In the small central constructions the stationary responses attract nearby states at equal phases exponentially. Fractal geometry here does not establish chaos. For a rational ratio, a single stationary trajectory is periodic and its image has dimension at most one. The full phase image can be larger.
 
 The [single-slope experiment](docs/05-crossover.md) proves a resolution crossover at order $|\lambda-\varphi|^{2/3}$. Its covering law is specific to that profile. The [published-example audit](docs/06-audit.md) derives dimension two in two other examples. A five-scale fit for Example 3 still gives 2.5057102 using direct evaluation of the steady Fourier solution.
 
@@ -84,6 +96,7 @@ Python 3.10+ and NumPy suffice for the tests and the numerical audit. Matplotlib
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m src.audit
+python -m src.prediction
 python -m src.twins
 python -m src.spectrum 23/10 --depth 24 --limit 4
 python -m scripts.figures

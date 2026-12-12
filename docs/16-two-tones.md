@@ -1,6 +1,6 @@
 # 16. What two sinusoids can do after switching
 
-[Article contents](README.md) · Section 16 of 19
+[Article contents](README.md) · Section 16 of 25
 
 Take the full switching circuit [(1.1)](01-system.md#eq-chua) with arbitrary nonzero real amplitudes and irrational frequency ratio,
 

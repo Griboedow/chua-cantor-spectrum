@@ -1,6 +1,6 @@
 # 19. A critical Cantor set with jointly continuous time laws
 
-[Article contents](README.md) · Section 19 of 19
+[Article contents](README.md) · Section 19 of 25
 
 At the largest possible Hausdorff dimension there is a stronger question. Can **every** small piece of the Cantor set have this same dimension, with the time densities changing continuously over the entire set? This prevents building the example by adjoining a sequence of smaller-dimensional sets at one limit point.
 
@@ -230,4 +230,4 @@ The same bound with a fixed factor holds at scale $h/2$. Interpolation from the 
 
 ---
 
-[← Collapse to a curve](18-rigidity.md) · [Article contents](README.md)
+[← Collapse to a curve](18-rigidity.md) · [Article contents](README.md) · [Velocity samples →](20-velocity.md)

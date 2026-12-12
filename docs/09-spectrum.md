@@ -1,6 +1,6 @@
 # 9. A whole spectrum from one input
 
-[Article contents](README.md) · Section 9 of 19
+[Article contents](README.md) · Section 9 of 25
 
 Fix $\alpha=2/3$. Can one circuit give dimensions $2.5$, $2.3$ and $2.1$ on three disjoint Cantor sets, with dimension $2$ at every other irrational ratio? Yes. In fact a single input can give every dimension in $[2,2.5]$, with each level above two as large in Hausdorff dimension as [Theorem 3.1](03-bound.md#thm-direction-bound) permits.
 

@@ -1,6 +1,6 @@
 # 7. Relation to previous work
 
-[Article contents](README.md) · Section 7 of 19
+[Article contents](README.md) · Section 7 of 25
 
 Quantitative bounds for almost periodic trajectories and the role of frequency arithmetic have a long history [[7](07-references.md#ref-7), [10](07-references.md#ref-10), [8](07-references.md#ref-8), [2](07-references.md#ref-2), [1](07-references.md#ref-1), [6](07-references.md#ref-6)]. In particular, Naito already described drastic changes of dimension under small variations of a frequency parameter [[8, Remark 5](07-references.md#ref-8)]. Our question keeps the forcing on the same two-dimensional torus and the state in $\mathbb R^3$. Even the nonexceptional ratios being compared can all be irrational.
 

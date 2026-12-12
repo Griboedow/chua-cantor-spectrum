@@ -1,6 +1,6 @@
 # Exceptional frequency ratios in the forced Chua system
 
-Research draft · 12 December 2026 · [По-русски](../README.ru.md)
+Research draft · 12 December 2026
 
 Two clocks drive one Chua circuit. Choose an ordinary torus, a trefoil tube and a figure-eight tube by turning only the second clock. The same signal also gives a solid closure on a Cantor set of ratios. In another experiment the geometry changes even though every entry of the lagged correlation matrix stays fixed.
 
@@ -10,6 +10,13 @@ Two clocks drive one Chua circuit. Choose an ordinary torus, a trefoil tube and 
 * **All dimensions from 2 to 2.5.** A separate input realizes a continuum of sharp Cantor levels.
 
 [See the spectrum](09-spectrum.md#thm-full-spectrum) · [Compare two Cantor sets](08-compact.md#two-compact-sets) · [Find the observation time](12-observation.md#thm-cantor-time)
+
+## What can a voltmeter tell us?
+
+* **In the original experiments** the closure of $(x(t),\dot y(t),\dot y(t+2\pi s))$ has dimension $7/3$ at $s=1/10$ and $5/2$ at $s=1/9$. [Why the decimal expansion matters](20-velocity.md#cor-three-velocity).
+* **Known input, hidden phase.** With a specially chosen drive, the voltage is analytic in time. Every finite list of distinct samples has a smooth joint density. [Two angles survive every finite test](21-delays.md#thm-delay-distributions). For a variant, [the sharp prediction rate](25-prediction.md#thm-prediction) holds against all Borel rules.
+* **Unknown input.** Even continuous records over arbitrarily long finite intervals can agree exactly while [the eventual dimensions differ](23-records.md#thm-records).
+* **Which sets of frequencies?** For compact sets of irrational ratios, [packing dimension zero](24-criterion.md#thm-criterion) is equivalent to one input having smooth delay laws at all finite lengths on that set. An [infinite bank of memories](22-memory.md#thm-memory) gives a stronger observation property for a thinner class.
 
 ## Contents
 
@@ -32,6 +39,12 @@ Two clocks drive one Chua circuit. Choose an ordinary torus, a trefoil tube and 
 17. [Choosing the knot by changing the frequency](17-knots.md)
 18. [How often can a response collapse to a curve?](18-rigidity.md)
 19. [A critical Cantor set with jointly continuous time laws](19-critical.md)
+20. [Where the missing dimension goes](20-velocity.md)
+21. [Two clocks, full dimension at every finite delay length](21-delays.md)
+22. [Infinite memory with smooth laws for every finite observation](22-memory.md)
+23. [What finite records cannot identify](23-records.md)
+24. [Exactly which frequency sets support arbitrarily many observations?](24-criterion.md)
+25. [How fast can any predictor learn the next reading?](25-prediction.md)
 
 ## How large can one level be?
 
@@ -67,6 +80,6 @@ Section [1](01-system.md) specifies the dynamics and observable. Section [2](02-
 
 ## Scope
 
-The conclusions concern the projection onto the three circuit coordinates. The stable central response model applies unless switching is explicitly allowed, as in Sections 11, 16 and 18. The distinction between a physical orbit closure, an invariant graph and a time law matters throughout. A fractal image alone establishes neither chaos nor global attraction. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
+The default observable is the projection onto the three circuit coordinates. Sections 20–25 specify when observations include derivatives, delays, memory or a time interval. The stable central response model applies unless switching is explicitly allowed, as in Sections 11, 16 and 18. The distinction between a physical orbit closure, an invariant graph and a time law matters throughout. A fractal image alone establishes neither chaos nor global attraction. This is a working manuscript. The accompanying tests check finite identities and computations. They do not certify the proofs.
 
 [Start with the system and observable →](01-system.md) · [Verification notes](../CHECKS.md) · [Related literature](../PRIOR-ART.md)

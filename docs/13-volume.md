@@ -1,6 +1,6 @@
 # 13. When can two clocks fill a volume?
 
-[Article contents](README.md) · Section 13 of 19
+[Article contents](README.md) · Section 13 of 25
 
 Let $\sigma$ be normalized Haar area on the phase torus. For the [steady response](01-system.md#eq-response) write
 

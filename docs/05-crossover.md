@@ -1,6 +1,6 @@
 # 5. A single exceptional slope and its resolution scale
 
-[Article contents](README.md) · Section 5 of 19
+[Article contents](README.md) · Section 5 of 25
 
 This construction uses one fixed scalar profile and one distinguished direction. It also gives a two-parameter estimate for the number of balls needed at a finite resolution. Write $N_\varepsilon(S)$ for the least number of Euclidean balls of radius $\varepsilon$ covering $S$, and set $\omega_\lambda=(1,\lambda)$, $D_\lambda=\omega_\lambda\cdot\nabla$. Let $\lambda_0=(1+\sqrt{5})/2$. We work with the phase image $S_\lambda=U_\lambda(\mathbb T^2)$, where
 

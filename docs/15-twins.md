@@ -1,6 +1,6 @@
 # 15. Equal spectra, different interiors
 
-[Article contents](README.md) · Section 15 of 19
+[Article contents](README.md) · Section 15 of 25
 
 Two signals can agree in every entry of the lagged covariance matrix, at every lag and every irrational clock ratio, yet give a surface in one experiment and a set containing a ball in the other. The example runs inside the central branch of [the original system](01-system.md). The loss of information occurs before any nonlinear switching.
 

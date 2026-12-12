@@ -1,6 +1,6 @@
 # 18. How often can a response collapse to a curve?
 
-[Article contents](README.md) · Section 18 of 19
+[Article contents](README.md) · Section 18 of 25
 
 One scalar drive can make the closure of a quasiperiodic trajectory a Hawaiian earring, infinitely many shrinking loops joined at one point. It can do so at just **one** irrational ratio if the drive genuinely uses both clocks. At every other irrational ratio with a continuous stationary response, the first two state coordinates jointly cover a rectangle. A Menger sponge is impossible at *any* ratio.
 
